@@ -1,0 +1,45 @@
+{
+  "usuarios": [
+    {
+      "id": "25a2",
+      "nombreUsuario": "Naomy",
+      "correoUsuario": "ngonzalezfwd@gmail.com",
+      "contraseñaUsuario": "12345678",
+      "cedulaUsuario": "119960697"
+    }
+  ],
+  "reportes": [
+    {
+      "id": "e599",
+      "userId": "25a2",
+      "titulo": "bache en calle central",
+      "tipo": "Reporte General",
+      "descripcion": "khbhvbkihvl",
+      "ubicacion": "puntarenas",
+      "estado": "Resuelto",
+      "fecha": "18/2/2026"
+    },
+    {
+      "id": "c738",
+      "userId": "25a2",
+      "titulo": "bache",
+      "tipo": "Proyecto Vial",
+      "descripcion": "jfhffhfhfffhf",
+      "ubicacion": "puntarenas",
+      "estado": "Pendiente",
+      "fecha": "18/2/2026"
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "7483",
+      "nombre": "callevdde",
+      "presupuesto": "4000000",
+      "fechaInicio": "2026-02-19",
+      "fechaFin": "2026-02-27",
+      "descripcion": "gtgmgmggkgkg",
+      "estado": "Planificado"
+    }
+  ],
+  "servicios": []
+}
